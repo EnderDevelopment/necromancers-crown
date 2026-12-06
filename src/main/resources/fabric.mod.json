@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "blackking",
+  "version": "1.0.0",
+  "name": "Black King",
+  "description": "A black king with a silver crown, three glowing gems (blue, cyan, purple) and a black hoodie with blue and purple stripes and silver details.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.blackking.BlackkingMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
